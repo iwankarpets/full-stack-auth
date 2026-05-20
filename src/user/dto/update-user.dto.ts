@@ -1,4 +1,4 @@
-import { IsBoolean, IsEmail, IsNotEmpty, IsString } from 'class-validator';
+import { IsEmail, IsNotEmpty, IsOptional, IsString } from 'class-validator';
 
 export class UpdateUserDto {
   @IsString()
@@ -10,6 +10,6 @@ export class UpdateUserDto {
   @IsNotEmpty()
   public email!: string;
 
-  @IsBoolean()
-  public isTwoFactorEanbled!: boolean;
+  @IsOptional()
+  public isTwoFactorEnabled!: boolean;
 }

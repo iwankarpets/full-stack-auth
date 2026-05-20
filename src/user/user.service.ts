@@ -72,7 +72,7 @@ export class UserService {
       data: {
         email: dto.email,
         displayName: dto.name,
-        isTwoFactorEnabled: dto.isTwoFactorEanbled,
+        isTwoFactorEnabled: dto.isTwoFactorEnabled,
       },
     });
 
